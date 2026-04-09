@@ -1,0 +1,114 @@
+.login_1{
+    background-color: rgb(71, 124, 236);
+    padding: 40px;
+    border-radius: 40px;
+    width: 550px;
+    box-shadow: 0 40px 25px rgba(0,0,0,0.2);
+    height: 400px;
+    background: linear-gradient(to bottom, rgb(1, 1, 100),rgb(1, 1, 200));
+}
+body{
+    transition: 2s;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(imagens/background.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url(imagens/background.png);
+    animation: moverFundo 70s ease infinite;
+}
+.login_2{
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.email{
+    margin-top: 30px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    padding: 15px;
+    border: 1px;
+}
+.senha{
+    margin-top: 10px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    padding: 15px;
+    border: 1px;
+}
+input{
+    transition: 0.4s;
+}
+input:hover{
+    box-shadow: 0 10px 150px rgba(255, 255, 255, 0.986);
+}
+
+button{
+    margin-top: 10px;
+    margin-bottom: 0px;
+    border-radius: 20px;
+    padding: 15px;
+    border: 1px;
+}
+
+button{
+    transition: 0.4s;
+}
+
+
+button:hover{
+    background-color: rgb(219, 218, 218);
+    box-shadow: 0 10px 150px rgba(255, 255, 255, 0.986);
+}
+
+
+h1{
+    color: aliceblue;
+    margin-bottom: 0px;
+    text-align: center;
+    justify-content: center;
+    font-size: 50px;
+}
+
+
+
+@keyframes moverFundo{
+    0%{
+        background-position: center;
+    }
+    20%{
+        background-position: left;
+    }
+    50%{
+        background-position: top;
+    }
+    75%{
+        background-position: right;
+    }
+    90%{
+        background-position: bottom;
+    }
+    100%{
+        background-position: center;
+    }
+}
+
+a{
+    margin-top: 10px;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    margin-left: 125px;
+    padding: 15px;
+    border: 1px;
+    align-items: center;
+    color: white;
+}
+a:hover{
+    color:aqua;
+}
+
